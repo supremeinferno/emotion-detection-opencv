@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+deepface
+scikit-learn
+pandas
+matplotlib
+tf-keras
+kagglehub
