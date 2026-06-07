@@ -1,5 +1,5 @@
 # Emotion-Aware Object Detection Pipeline
-**Submitted by:** Pranav Garg | **Roll Number:** 1024170298  
+**Submitted by:** supremeinferno
 **ELC Activity:** Multimodal Sentiment Analysis & Emotion-Related Object Detection
 
 ---
